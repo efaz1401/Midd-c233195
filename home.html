@@ -1,0 +1,53 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenSpace Club</title>
+  <script src="script.js" defer></script>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.0/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-green-100 text-gray-800 font-sans">
+
+  <!-- Header & Navigation -->
+  <header class="bg-white shadow p-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold text-green-700">GreenSpace Club</h1>
+    <nav>
+      <ul class="flex gap-4 text-green-600 font-medium">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Add Activity</a></li>
+        <li><a href="#">My Activities</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="text-center py-6 bg-green-200">
+    <h2 class="text-xl font-semibold">Plan and track your club activities efficiently.</h2>
+  </section>
+
+  <!-- Activity Form -->
+  <main class="p-6 max-w-4xl mx-auto">
+    <form id="activity-form" class="grid gap-4 sm:grid-cols-2 bg-white p-6 rounded shadow">
+      <input type="text" id="name" placeholder="Activity Name" required class="border p-2 rounded" />
+      <input type="date" id="date" required class="border p-2 rounded" />
+      <input type="time" id="time" required class="border p-2 rounded" />
+      <textarea id="description" placeholder="Description" required class="border p-2 rounded sm:col-span-2"></textarea>
+      <button type="submit" class="bg-green-600 text-white py-2 px-4 rounded hover:bg-green-700 sm:col-span-2">Add Activity</button>
+    </form>
+
+    <!-- Confirmation Message -->
+    <p id="message" class="mt-4 text-green-700 font-medium hidden"></p>
+
+    <!-- Activity List -->
+    <section id="activity-list" class="mt-6 grid gap-4 sm:grid-cols-2"></section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white text-center p-4 text-sm text-gray-500">
+    &copy; 2025 GreenSpace Club. All rights reserved.
+  </footer>
+
+</body>
+</html>
